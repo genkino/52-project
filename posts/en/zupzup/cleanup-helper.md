@@ -9,11 +9,11 @@ Saving everything you come across in ZupZup isn’t always the answer. There’s
 
 But going through your entire collection is a chore. That’s why we’re building Cleanup Helper for ZupZup 1.17: a place to start with duplicates, items you haven’t opened in a while, and items that take up a lot of space.
 
-> **These screenshots are from an in-development build of ZupZup 1.17.** We’re still trying it out and refining it. The screens, button labels, and steps may change before release.
+> **The Tools, Duplicates, and Unopened screenshots are from a development build of ZupZup 1.17.** The photo size instructions have been updated to match the released app.
 
 ![The Tools tab lists Cleanup Helper separately, below Screenshot Cleanup.](/media/zupzup-guides/cleanup-helper/01-tools.png)
 
-*Open Cleanup Helper from the Tools tab. It’s separate from Screenshot Cleanup.*
+*The development build showed Cleanup Helper in the Tools tab, separate from Screenshot Cleanup.*
 
 ## When you save the same thing twice
 
@@ -33,10 +33,20 @@ In Unopened, you can look back 30 days, 90 days, 180 days, or a year. Not openin
 
 ## When you want to keep something that takes up space
 
-Large shows you which items take up the most space. For items that contain photos, we’re working on a separate Reduce Image Size option, so deletion isn’t your only choice. The idea is to compare the images and file sizes before and after, then decide whether to keep the original or reduce its size.
+In the Items tab, open the More (···) menu, choose Cleanup Candidates, then tap Large to see which items take up the most space. Open a large item and choose a photo to compare with the original. If you’re happy with the result, tap “Replace This Photo” to replace only that photo.
 
-![The Large tab lists each item’s size, with a separate Reduce Image Size button above the list.](/media/zupzup-guides/cleanup-helper/04-large.png)
+![Before: the photo row shows the original JPEG file size.](/media/zupzup-guides/cleanup-helper/photo-size-before.webp)
 
-*In Large, check the size shown for each item. Reduce Image Size is a separate option above the list.*
+*Before: the photo row shows the original JPEG file size.*
+
+![Comparison: the original and HEIC version of the same photo appear side by side.](/media/zupzup-guides/cleanup-helper/photo-size-compare.webp)
+
+*Comparison: the original and HEIC version of the same photo appear side by side.*
+
+![After: the same row shows completion and the saved HEIC file size.](/media/zupzup-guides/cleanup-helper/photo-size-after.webp)
+
+*After: the same row shows completion and the saved HEIC file size.*
+
+These are the file sizes of the same synthetic test image before and after replacement. The savings are specific to this example and do not indicate how much device storage was freed. The app screenshots are in Korean.
 
 Cleanup Helper doesn’t decide what to throw away. It gives you somewhere to start; you choose what to keep and what to let go of. Finding an unread article again is as much a part of tidying up as clearing out something you no longer need.
