@@ -78,7 +78,7 @@ test('RSS generation creates one feed for each supported locale', () => {
 
 test('all approved localized articles are published; the old root test post stays excluded', () => {
   const posts = getAllPosts()
-  assert.equal(posts.length, 39)
+  assert.equal(posts.length, 42)
   assert.deepEqual(
     posts
       .map(({ locale, product, slug }) => ({ locale, product, slug }))
@@ -86,6 +86,7 @@ test('all approved localized articles are published; the old root test post stay
     [
       { locale: 'en', product: 'gatherly', slug: 'gatherly-first-read' },
       { locale: 'en', product: 'gatherly', slug: 'save-for-later-and-organize' },
+      { locale: 'en', product: 'gatherly', slug: 'update-1-39' },
       { locale: 'en', product: 'zupzup', slug: '117-development-notes' },
       { locale: 'en', product: 'zupzup', slug: 'cleanup-helper' },
       { locale: 'en', product: 'zupzup', slug: 'document-scan-and-organize' },
@@ -99,6 +100,7 @@ test('all approved localized articles are published; the old root test post stay
       { locale: 'en', product: 'zupzup', slug: 'zupzup-first-save' },
       { locale: 'ja', product: 'gatherly', slug: 'gatherly-first-read' },
       { locale: 'ja', product: 'gatherly', slug: 'save-for-later-and-organize' },
+      { locale: 'ja', product: 'gatherly', slug: 'update-1-39' },
       { locale: 'ja', product: 'zupzup', slug: '117-development-notes' },
       { locale: 'ja', product: 'zupzup', slug: 'cleanup-helper' },
       { locale: 'ja', product: 'zupzup', slug: 'document-scan-and-organize' },
@@ -112,6 +114,7 @@ test('all approved localized articles are published; the old root test post stay
       { locale: 'ja', product: 'zupzup', slug: 'zupzup-first-save' },
       { locale: 'ko', product: 'gatherly', slug: 'gatherly-first-read' },
       { locale: 'ko', product: 'gatherly', slug: 'save-for-later-and-organize' },
+      { locale: 'ko', product: 'gatherly', slug: 'update-1-39' },
       { locale: 'ko', product: 'zupzup', slug: '117-development-notes' },
       { locale: 'ko', product: 'zupzup', slug: 'cleanup-helper' },
       { locale: 'ko', product: 'zupzup', slug: 'document-scan-and-organize' },
@@ -134,7 +137,7 @@ test('all approved localized articles are published; the old root test post stay
   const feeds = generateAllRSSFeeds()
   assert.deepEqual(feeds.map(({ locale }) => locale), ['ko', 'en', 'ja'])
   assert.ok(feeds.every(({ xml }) => !xml.includes('first-post')))
-  assert.deepEqual(feeds.map(({ xml }) => (xml.match(/<item>/g) ?? []).length), [13, 13, 13])
+  assert.deepEqual(feeds.map(({ xml }) => (xml.match(/<item>/g) ?? []).length), [14, 14, 14])
   assert.match(feeds[0].xml, /Gatherly/)
   assert.match(feeds[0].xml, /읽고 끝내기 아까운 글을 보관하는 두 가지 방법/)
   assert.match(feeds[0].xml, /ZupZup/)
