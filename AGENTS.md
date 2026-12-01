@@ -19,6 +19,10 @@ Follow the [README](README.md) for the article lifecycle, local verification, an
 - When work is completed, cancelled, or removed from roadmap tracking, verify it no longer appears as active. Do not archive a tracked item merely because it is or becomes a sub-issue. Archive an open project item only if the work is no longer selected for roadmap tracking; preserve the GitHub issue and restore its project item if it is selected again. Preserve issue, milestone, and publication history. If roadmap access is unavailable, keep the issue change and report that project sync is pending rather than creating a duplicate project.
 - Roadmap selection is independent from publication milestones. Moving roadmap items does not change public release scope.
 
+## Execution handoffs
+
+At intake, record the outcome, scope and exclusions, dependencies, and verifiable completion. Scope agreement does not authorize implementation. For active work, verify the next authorized execution actually started before marking a handoff complete; reconcile by issue and predecessor run to avoid duplicate starts. Isolate a blocked gate and record the conditions for retry; continue independent, authorized work. Keep missed handoffs recovered by checks, actual requester nudges, and verified environment-block duration separate in the existing record. Apply this to every managed issue as it is touched, without bulk board changes or additional reports.
+
 ## Publication tracking
 
 - Keep unselected work in the backlog. Use a publication milestone for the actual selected scope, including unfinished work only when it explicitly blocks that publication. At scope freeze, return omitted work to the backlog unless it remains an explicit blocker. Do not relabel historical work or alter milestone scope merely to apply this convention.
