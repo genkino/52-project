@@ -48,7 +48,7 @@ export default async function LocaleLayout({
           href={sitePath(`/${locale}/feed.xml`)}
         />
       </head>
-      <body>{children}</body>
+      <body>{children}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d1a4b8abbf004747b462ee57961716f2"}' /></body>
     </html>
   )
 }
