@@ -2,6 +2,11 @@
 
 Follow the [README](README.md) for the article lifecycle, local verification, and production deployment. This document describes how to track work; it does not grant permission to publish, merge, deploy, or change access.
 
+## Root-cause bug fixes
+
+- Minimize the change **scope**, not the number of changed lines. Fix the cause in the normal process, shared contract, or authoritative state owner instead of adding symptom-specific exceptions. Make necessary structural corrections and remove superseded workarounds or duplicate paths; avoid unrelated refactoring.
+- If a fix exposes another related failure, immediately reassess the shared cause and design rather than stacking more patches. Verify the affected entry paths, state transitions, and shared invariants (including legitimate failure/recovery paths). Existing verification and approval gates still apply; a change to agreed product scope or behavior requires approval.
+
 ## Backlog and issue hierarchy
 
 - Search for an existing issue before creating one. State the intended outcome, scope, exclusions, and how to verify completion. Use existing project, type, and priority labels when they fit; keep unscheduled work out of release milestones.
